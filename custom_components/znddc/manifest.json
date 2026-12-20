@@ -1,0 +1,13 @@
+{
+  "domain": "znddc",
+  "name": "智能电动车管家",
+  "codeowners": ["@cnMeeko"],
+  "config_flow": true,
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "documentation": "https://github.com/cnMeeko/znddc",
+  "issue_tracker": "https://github.com/cnMeeko/znddc/issues",
+  "requirements": [],
+  "version": "1.0.1",
+  "loggers": ["custom_components.znddc"]
+}
